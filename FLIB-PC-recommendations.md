@@ -18,4 +18,4 @@ Recommended minimum configuration:
 
 Please note that the amount and performance of storage needed (i.e., HDD, SSD, ...) strongly depends on your setup (i.e., number of connected links, link utilization, ...). One CBMnet link can produce ~250 MB/s. The absolute maximum data rate a FLIB can produce is ~2 GB/s.
 
-\*: Please see the FLIB Installation Guide (https://code.compeng.uni-frankfurt.de/documents/7) for more information on electrical and mechanical considerations of installing the FLIB.
+\*: Please see the [FLIB Installation Guide](../FLIB-Installation-Guide) for more information on electrical and mechanical considerations of installing the FLIB.
